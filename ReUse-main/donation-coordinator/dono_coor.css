@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* KEYFRAMES */
+@keyframes fade-down{
+ 0%{
+    opacity: 0%;
+    transform: translateY(-30px) scale(0.9); 
+ }  
+ 
+ 100%{
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+ }
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+.top-bar .logo {
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-decoration: none;
+    color: #333;
+}
+.top-bar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+}
+
+/* ===== WELCOME BANNER ===== */
+.welcome {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.welcome-donation {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    animation: fade-down 0.5s 0.4s backwards;
+}
+
+.welcome-rule {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    animation: fade-down 0.5s 0.4s backwards;
+}
+/* ===== ACTION CARDS LAYOUT (WIREFRAME EXACT) ===== */
+.action-cards {
+    padding: 0 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.action-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.action-card {
+    background-color: #d4edda; /* Light green */
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #155724;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    flex: 1 1 calc(50% - 6px);
+    min-width: 120px;
+
+    /* ✅ PERFECT CENTERING INSIDE BOX */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.action-card:hover {
+    background-color: #c3e6cb;
+}
+
+/* First row: single centered card */
+.action-row.single {
+    justify-content: center;
+}
+.action-row.single .action-card {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 300px;
+}
+
+/* ===== FULL WIDTH SECTIONS (GREY, INTERACTABLE) ===== */
+.content-section {
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    background-color: #d4edda; /* Soft grey */
+    border: 2px solid #d4edda;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.content-section-1 {
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    background-color: #d4edda; /* Soft grey */
+    border: 2px solid #d4edda;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.content-section-1 {
+    opacity: 0.8;
+}
+
+.content-section:hover {
+    opacity: 0.8;
+}
+
+/* ===== HIDE AUTH-ONLY BY DEFAULT ===== */
+[data-visible="auth"] {
+    display: none;
+}
+
+/* ===== NEW: DIVIDER LINE BELOW ACTION CARDS ===== */
+.divider {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 600px;
+    height: 2px;
+    background-color: #999;
+}
+
+.email-table {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 300px;
+    max-width: 300px;
+    width: 100%;
+    background-color: #579565;
+    border: 2px solid  black;
+    overflow-y: auto;
+    border-radius: 10px;
+    animation: fade-down 0.5s 0.4s backwards;
+}
+
+.email-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.email-table th {
+    background-color: #579565;
+    color: white;
+    border-bottom: 2px solid black;
+    position: sticky;
+    top: 0;
+}
+
+.item_description {
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #000000;
+    max-width: 300px;
+    width: 100%;
+    background-color: #579565;
+    color: white;  
+    animation: fade-down 0.5s 0.4s backwards;
+}
+
+.email_data{
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+    margin: 0 auto;
+}
+
+.selectable-row{
+    border-bottom: 2px  black solid;
+    display: flex;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.selectable-row-non-clickable{
+    border-bottom: 2px black solid;
+    display: flex;
+    background-color: #c3e6cb;
+}
+
+.selected {
+    margin: 0 auto;
+    background-color: #c3e6cb;
+    color: rgb(31, 29, 29);
+    font-weight: bold;
+}
+
+.displayed_image{
+    border-radius: 10px;
+    max-width: 275px;
+    height: auto;
+    margin: 10px auto;
+}
+
+.email_confirmation_page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* animation: fade-down 0.5s 0.4s backwards; */
+}
+
+.publish_confirmation_btn{
+    width: 200px;
+    margin: 20px auto 20px auto;
+    padding: 10px;
+    background-color: #c3e6cb;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    animation: fade-down 0.5s 0.4s backwards;
+}
+
+.publish_confirmation_btn:active{
+    background-color: #3a7147;
+    transform: scale(0.85);
+    color: white;
+}
+
+.logs_table { 
+    border-radius: 10px;
+    background-color: #3a7147;
+    width: 80%;
+    margin: 20px auto; 
+    border-collapse: separate; 
+    border: 2px solid #3a7147;
+    animation: fade-down 0.5s 0.4s backwards;
+}
+
+.logs_table_th { 
+    background-color: #c3e6cb; 
+    border-radius: 5px;
+    border: 2px solid #3a7147;
+    padding: 10px; 
+    text-align: center; 
+
+}
+.logs_table_td { 
+    border: 2px solid #3a7147;
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px; 
+    text-align: center;
+}
+
+/* rule lookup */
+.line_rl{
+    margin: auto;
+    background-color: black;
+    border: 2px solid black;
+    width: 80%;
+    animation: fade-down 0.5s 0.6s backwards;
+}
+
+.line_rl2{
+    margin: auto;
+    background-color: black;
+    border: 2px solid black;
+    width: 80%;
+    animation: fade-down 0.5s 1s backwards;
+}
+
+.rule{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.rule_p{
+    text-align: left;
+    margin: 10px 50px 10px 50px;
+    animation: fade-down 0.5s 0.8s backwards;
+}
+

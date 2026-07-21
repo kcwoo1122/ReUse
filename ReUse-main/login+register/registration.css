@@ -1,0 +1,59 @@
+/* ---------- RESET ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f2f7; }
+
+/* ---------- COMMON ---------- */
+.login-wrapper { width: 100%; min-height: 100vh; animation: fadeSlide .6s ease-out both; }
+.card { background: #ffffff; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.11); }
+.form-title { font-size: 1.5rem; font-weight: 600; margin-bottom: 1.4rem; color: #1d1d1f; }
+.login-form label { font-size: .75rem; color: #8e8e93; letter-spacing: .4px; margin-bottom: .3rem; display: block; }
+.login-form input { width: 100%; padding: .75rem 1rem; font-size: 1rem; border: 1px solid #d1d1d6; border-radius: 6px; margin-bottom: 1rem; }
+.login-form input:focus { outline: none; border-color: #0071e3; box-shadow: 0 0 0 3px rgba(0,113,227,.18); }
+.forgot { font-size: .85rem; color: #0071e3; text-decoration: none; align-self: flex-start; margin-bottom: 1.4rem; }
+.login-form button { width: 100%; padding: .85rem; font-size: 1rem; font-weight: 600; color: #fff; background: #0071e3; border: none; border-radius: 6px; cursor: pointer; transition: background .2s; }
+.login-form button:hover { background: #005bb5; }
+
+/* ------ logo link ------ */
+.logo {
+    text-decoration: none;   /* keep it clean */
+    color: inherit;          /* same colour as before */
+    cursor: pointer;
+}
+
+/* ---------- DESKTOP (>600px) ---------- */
+@media (min-width: 601px) {
+    .mob-bar { display: none; }
+    .desk-bar { background: #ffffff; border-bottom: 1px solid #e5e5ea; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2.5rem; }
+    .desk-bar .logo { font-weight: 700; font-size: 1.1rem; color: #1d1d1f; }
+    .desk-bar nav a { margin-left: 1.5rem; font-size: .95rem; color: #8e8e93; text-decoration: none; }
+    .desk-bar nav a.active { color: #0071e3; font-weight: 600; }
+    .card { width: 420px; margin: 4rem auto 0; padding: 2.2rem 2.5rem 2.8rem; }
+}
+
+/* ---------- MOBILE (≤600px) ---------- */
+@media (max-width: 600px) {
+    body { background: #ffffff; }
+    .desk-bar { display: none; }
+    .mob-bar { background: #ffffff; border-bottom: 1px solid #e5e5ea; display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; }
+    .mob-bar .logo { font-weight: 700; font-size: 1.1rem; color: #1d1d1f; }
+    .mob-bar nav a { margin-left: 1rem; font-size: .95rem; color: #8e8e93; text-decoration: none; }
+    .mob-bar nav a.active { color: #0071e3; font-weight: 600; }
+    .card { box-shadow: none; padding: 2.5rem 1.5rem; }
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeSlide {
+    0%   { opacity: 0; transform: translateY(25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ------ login / register switch link ------ */
+.switch-link {
+    display: block;
+    font-size: .85rem;
+    color: #0071e3;
+    text-decoration: none;
+    margin-top: 1.2rem;
+    text-align: center;
+}
+.switch-link:hover { text-decoration: underline; }

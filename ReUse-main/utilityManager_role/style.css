@@ -1,0 +1,176 @@
+/* style.css */
+:root {
+    --primary-color: #000000;
+    --accent-color: #d4edda; /* (Green) */
+    --bg-color: #ffffff;
+    --text-color: #333;
+    --input-border: #ccc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif; 
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Layouts */
+main {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+}
+
+h1.welcome-text {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+/* Dashboard Cards */
+.dashboard-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--accent-color);
+    width: 300px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #999;
+    transition: transform 0.2s;
+    text-decoration: none; 
+    color: black;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Form Containers */
+.form-wrapper {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Toggle Tabs (Add/Delete) - UPDATED */
+.toggle-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.toggle-btn {
+    padding: 10px 20px;
+    background-color: #f0fdf4; /* CHANGED: Grey to very light green for inactive state */
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.toggle-btn.active {
+    background-color: var(--accent-color); /* This is #d4edda */
+    border: 1px solid #999;
+}
+
+/* Form Box Styling */
+.form-box {
+    background-color: var(--accent-color);
+    padding: 40px;
+    border: 1px solid #999;
+    text-align: left;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+button.confirm-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button.confirm-btn:hover {
+    background-color: #d4edda; /* CHANGED: Hover to green */
+}
+
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 15px; }
+    .dashboard-grid { flex-direction: column; align-items: center; }
+}
